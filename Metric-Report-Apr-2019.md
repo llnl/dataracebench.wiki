@@ -1,3 +1,6 @@
+## Evaluation platform:
+Intel(R) Xeon(R) CPU E5-2695 v4
+
 ## Metric report:
 
 | tool      | recall-min | recall-max | precision-min | precision-max | accuracy-min | accuracy-max | 
