@@ -1,3 +1,6 @@
+## Evaluation platform:
+Intel(R) Xeon(R) CPU E5-2695 v4
+
 |     |                                           |                 |                 |            |                  |                  |             |                |                |           |                |                |           |                    |                    |               | 
 |-----|-------------------------------------------|-----------------|-----------------|------------|------------------|------------------|-------------|----------------|----------------|-----------|----------------|----------------|-----------|--------------------|--------------------|---------------| 
 | id  | filename                                  | races-min_intel | races-max_intel | type_intel | races-min_archer | races-max_archer | type_archer | races-min_tsan | races-max_tsan | type_tsan | races-min_romp | races-max_romp | type_romp | races-min_helgrind | races-max_helgrind | type_helgrind | 
