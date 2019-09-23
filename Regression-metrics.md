@@ -1,9 +1,10 @@
 ## Evaluation platform:
 Intel(R) Xeon(R) CPU E5-2695 v4
 
+
 ## Summary
 
-| full_tool_name                  | Correct (TP/TN) | Incorrect (FP/FN) | Mix | Error |
+| Tool-Compiler                  | Correct (TP/TN) | Incorrect (FP/FN) | Mix | Error |
 | ------------------------------- | --------------- | ----------------- | --- | ----- |
 | archer1.0-clang3.9.1          | 93              | 6                 | 2   | 15    |
 | archer2.0-clang6.0.0          | 58              | 53                | 0   | 5     |
@@ -24,7 +25,7 @@ Intel(R) Xeon(R) CPU E5-2695 v4
 
 ## Metric report:
 
-| full_tool_name                  | successRate | errorRate | precision(min-max) | recall(min-max) | accuracy(min-max) |
+| Tool-Compiler                  | successRate | errorRate | precision(min-max) | recall(min-max) | accuracy(min-max) |
 | ------------------------------- | ----------- | --------- | ------------------ | --------------- | ----------------- |
 | archer1.0-clang3.9.1          | 0.8         | 0.13      | 1.0-1.0            | 0.85-0.89       | 0.92-0.94         |
 | archer2.0-clang6.0.0          | 0.5         | 0.04      | 0.52-0.52          | 0.97-0.97       | 0.52-0.52         |
