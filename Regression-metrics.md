@@ -44,6 +44,9 @@ Intel(R) Xeon(R) CPU E5-2695 v4
 | tsan7.1.0-clang7.1.0      | 0.84        | 0.04      | 0.96-0.98          | 0.79-0.91       | 0.87-0.95         |
 | tsan8.0.1-clang8.0.1      | 0.81        | 0.05      | 0.96-0.98          | 0.76-0.86       | 0.85-0.92         |
 
+
+\* Archer 2.0 with "export TSAN_OPTIONS="ignore_noninstrumented_modules=1" 
+
 ## Metrics formula:
 
 precision (P) = TP/(TP + FP)
