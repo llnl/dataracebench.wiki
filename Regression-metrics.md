@@ -46,6 +46,7 @@ Intel(R) Xeon(R) CPU E5-2695 v4
 
 
 \* Archer 2.0 with "export TSAN_OPTIONS="ignore_noninstrumented_modules=1" 
+\* ThreadSanitizer uses LLVM OpenMP runtime with LIBOMP_TSAN_SUPPORT turned on
 
 ## Metrics formula:
 
