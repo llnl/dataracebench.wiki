@@ -5,7 +5,7 @@
 
 
 | DataRaceBench version | C/C++ Metrics report | C/C++ Detailed Report|  Fortran Metrics report | Fortran Detailed Report| 
-|------------|------------|------------|------------|
+|------------|------------|------------|------------|------------|
 | 1.3.0  | [[C/C++ Metrics Aug 2020]]| [[C/C++ Details Aug 2020]] | [[Fortran Metrics Aug 2020]]| [[Fortran Details Aug 2020]] 
 | 1.3.0  |  | [[Filtered C/C++ Details Aug 2020]] | | [[Filtered Fortran Details Aug 2020]] 
 
