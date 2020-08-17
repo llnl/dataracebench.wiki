@@ -104,3 +104,6 @@ GPU Architecture - NVIDIA V100 (Volta)
 |163|DRB163-simdmissinglock1-orig-gpu-no.c|N|0|TN|0|TN|0|TN|4|FP                |
 |165|DRB165-taskdep4-orig-omp50-yes.c|Y||CSF||CSF|0|FN||CSG                     |
 |167|DRB167-taskdep4-orig-no-omp50.c|N||CSF||CSF|0-1|FP||CSF                    |
+|170|DRB170-nestedloops-orig-no.c|N|0|TN|2|FP|0|TN|0|TN                         |
+|171|DRB171-threadprivate3-orig-no.c|N|0|TN|0-1|FP|0|TN|0|TN                    |
+|172|DRB172-critical2-orig-no.c|N|0|TN|1|FP|0|TN|1|FP                           |
