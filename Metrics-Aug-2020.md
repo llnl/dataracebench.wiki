@@ -31,7 +31,7 @@ specificity (S) = TN / ( TN + FP)
 
 F1 score (F1) = 2 * (P * R) / (P + R)
 
-test support rate (TSR) = TP + TN
+test support rate (TSR) = (TP +FP +TN +FN)/(TEST NUMBER) 
 
 adjusted F1 (AF1) = TSR * F1
 
