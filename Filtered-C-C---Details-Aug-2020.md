@@ -80,10 +80,10 @@ GPU Architecture - NVIDIA V100 (Volta)
 |122|DRB122-taskundeferred-orig-no.c|N|0|TN|1|FP|0|TN|0|TN                      |
 |123|DRB123-taskundeferred-orig-yes.c|Y|4-6|TP|1|TP|0|FN|4-6|TP                 |
 |125|DRB125-single-orig-no.c|N|0|TN|0|TN|0|TN|7|FP                              |
-|131|DRB131-taskdep4-orig-yes-omp45.c|N|0|TN|1-2|FP|0|TN|2|FP                   |
+|131|DRB131-taskdep4-orig-omp45-yes.c|Y|0|FN|1-2|TP|0|FN|2|TP                   |
 |132|DRB132-taskdep4-orig-no-omp45.c|N|0|TN|0-1|FP|0|TN|2|FP                    |
 |133|DRB133-taskdep5-orig-no-omp45.c|N|0|TN|0-1|FP|0|TN|2|FP                    |
-|134|DRB134-taskdep5-orig-yes-omp45.c|N|1|FP|0-2|FP|0|TN|2|FP                   |
+|134|DRB134-taskdep5-orig-omp45-yes.c|Y|1|TP|0-2|TP|0|FN|2|TP                   |
 |135|DRB135-taskdep-mutexinoutset-orig-no.c|N||CSF||CSF|0-1|FP|2-4|FP           |
 |138|DRB138-simdsafelen-orig-yes.c|Y|0|FN|0|FN|4|TP|0|FN                        |
 |139|DRB139-worksharingcritical-orig-no.c|N|0|TN|0|TN|4|FP|0|TN                 |
@@ -102,5 +102,5 @@ GPU Architecture - NVIDIA V100 (Volta)
 |160|DRB160-nobarrier-orig-gpu-yes.c|Y|0|FN|0|FN|0|FN|0|FN                      |
 |162|DRB162-nolocksimd-orig-gpu-no.c|N||CSF|0|TN|0|TN|4|FP                      |
 |163|DRB163-simdmissinglock1-orig-gpu-no.c|N|0|TN|0|TN|0|TN|4|FP                |
+|165|DRB165-taskdep4-orig-omp50-yes.c|Y||CSF||CSF|0|FN||CSG                     |
 |167|DRB167-taskdep4-orig-no-omp50.c|N||CSF||CSF|0-1|FP||CSF                    |
-|168|DRB168-taskdep5-orig-yes-omp50.c|N||CSF||CSF|0-1|FP||CSF			|
