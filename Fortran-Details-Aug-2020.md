@@ -134,10 +134,10 @@ GPU Architecture - NVIDIA V100 (Volta)
 |128|DRB128-tasking-threadprivate2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN            |
 |129|DRB129-mergeable-taskwait-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN               |
 |130|DRB130-mergeable-taskwait-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN                |
-|131|DRB131-taskdep4-orig-yes-omp45.f95|N|0|TN|2|FP||RSF|2|FP                   |
+|131|DRB131-taskdep4-orig-omp45-yes.f95|Y|0|FN|2|TP||RSF|2|TP                   |
 |132|DRB132-taskdep4-orig-no-omp45.f95|N|0|TN|1|FP|0|TN|2|FP                    |
 |133|DRB133-taskdep5-orig-no-omp45.f95|N|1|FP|1|FP|0|TN|3|FP                    |
-|134|DRB134-taskdep5-orig-yes-omp45.f95|N|1|FP|2|FP|0|TN|2|FP                   |
+|134|DRB134-taskdep5-orig-omp45-yes.f95|Y|1|TP|2|TP|0|FN|2|TP                   |
 |135|DRB135-taskdep-mutexinoutset-orig-no-omp50.f95|N||CSF||CSF||CSF||CSF       |
 |136|DRB136-taskdep-mutexinoutset-orig-yes.f95|Y|1-2|TP|1-3|TP|0|FN|4-5|TP      |
 |137|DRB137-simdsafelen-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN                       |
@@ -145,7 +145,7 @@ GPU Architecture - NVIDIA V100 (Volta)
 |139|DRB139-worksharingcritical-orig-no.f95|N|0|TN||CSF|0|TN|0|TN               |
 |140|DRB140-reduction-barrier-orig-yes.f95|Y|7|TP|0|FN|4|TP|7|TP                |
 |141|DRB141-reduction-barrier-orig-no.f95|N|0|TN|0|TN|4|FP|7|FP                 |
-|142|DRB142-acquirerelease-orig-yes-omp50.f95|N||CSF||CSF||CSF||CSF             |
+|142|DRB142-acquirerelease-orig-yes-omp50.f95|Y||CSF||CSF||CSF||CSF             |
 |143|DRB143-acquirerelease-orig-no-omp50.f95|N||CSF||CSF||CSF||CSF              |
 |144|DRB144-critical-missingreduction-orig-gpu-yes.f95|Y||CSF|0|FN|0|FN||CSF    |
 |145|DRB145-atomiccritical-orig-gpu-no.f95|N||CSF|0|TN|4|FP||CSF                |
@@ -168,9 +168,9 @@ GPU Architecture - NVIDIA V100 (Volta)
 |162|DRB162-nolocksimd-orig-gpu-no.f95|N||CSF|0|TN|4|FP||CSF                    |
 |163|DRB163-simdmissinglock1-orig-gpu-no.f95|N||CSF|0|TN|4|FP||CSF              |
 |164|DRB164-simdmissinglock1-orig-gpu-yes.f95|Y||CSF|4|TP|68|TP||CSF            |
-|165|DRB165-taskdep4-orig-yes-omp50.f95|N||CSF||CSF||CSF||CSF                   |
+|165|DRB165-taskdep4-orig-yes-omp50.f95|Y||CSF||CSF||CSF||CSF                   |
 |166|DRB166-taskdep4-orig-no-omp50.f95|N||CSF||CSF||CSF||CSF                    |
 |167|DRB167-taskdep5-orig-no-omp50.f95|N||CSF||CSF||CSF||CSF                    |
-|168|DRB168-taskdep5-orig-yes-omp50.f95|N||CSF||CSF||CSF||CSF                   |
+|168|DRB168-taskdep5-orig-yes-omp50.f95|Y||CSF||CSF||CSF||CSF                   |
 |169|DRB169-workshare-orig-yes.f95|Y|0|FN|0|FN|4|TP|1-2|TP                      |
 |170|DRB170-workshare-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP							|
