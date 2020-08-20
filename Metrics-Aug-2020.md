@@ -41,7 +41,8 @@ adjusted F1 (AF1) = TSR * F1
 
 | Tool | Version | Compiler |
 |-----------|------------|------------|
-|ThreadSanitizer| 10.0 | Clang/LLVM 10.0 |
+|ThreadSanitizer| 10.0.0 | Clang/LLVM 10.0.0 |
+|TSan(GPU)| 10.0.1 | Clang/LLVM 10.0.1 |
 |Archer | release_60 | Clang/LLVM 6.0 |
 |Intel Inspector | 2020 (build 603904) | Intel Compiler 19.1.0.166|
 |ROMP| 20ac93c |  GCC/gfortran 7.4.0 |
