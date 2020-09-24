@@ -38,6 +38,8 @@ After downloading the docker image, a user needs to create containers for all th
 
 DRB is automated with the provided scripts which are covered in the next section.
 
+It is recommended to update the copy of DRB in the docker to the latest version from the master branch of https://github.com/LLNL/dataracebench to have latest bug fixes. 
+
 ## A.3  Evaluation Workflow
 Once the above setup is completed, one can start and enter the respective docker container using one of the below commands:
 * docker start drb\_archer; sudo docker exec -it -u root drb\_archer bash
