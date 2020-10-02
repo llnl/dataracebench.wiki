@@ -1,5 +1,5 @@
 ## Evaluation platform:
-CPU Architecture - IBM Power9
+CPU Architecture - IBM Power9 or Intel Xeon
 
 GPU Architecture - NVIDIA V100 (Volta)
 
