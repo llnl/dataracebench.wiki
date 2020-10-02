@@ -52,7 +52,7 @@ GPU Architecture - NVIDIA V100 (Volta)
 |44|DRB044-adi-tile-no.F95|N|0|TN||CSF|0|TN|93-113|FP                           |
 |45|DRB045-doall1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN                             |
 |46|DRB046-doall2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN                             |
-|47|DRB047-doallchar-orig-yes.f95|Y|0|FN|3|TP|0|FN||CSF                         |
+|47|DRB047-doallchar-orig-no.f95|N|0|TN|3|FP|0|TN||CSF                         |
 |48|DRB048-firstprivate-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN                       |
 |49|DRB049-write-orig-no.f95|N|0|TN|8|FP|0|TN|0|TN                              |
 |50|DRB050-functionparameter-orig-no.f95|N|7|FP|1|FP|8|FP|7|FP                  |
