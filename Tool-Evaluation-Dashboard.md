@@ -1,3 +1,5 @@
+We try to publish the latest evaluation results of available data race detection tools for OpenMP. You can contact us (through github issue tracker) if you want to include your tools into the reports. 
+
 | DataRaceBench version | Metrics report | Detailed Report| 
 |------------|------------|------------|
 | 1.2.0 | [[Metric Report Apr 2019]]  | [[Summary report Apr 2019]] |
