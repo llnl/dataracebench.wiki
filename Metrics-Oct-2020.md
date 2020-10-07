@@ -45,3 +45,6 @@ adjusted F1 (AF1) = TSR * F1
 |Archer | release_60 | Clang/LLVM 6.0 |
 |Intel Inspector | 2020 (build 603904) | Intel Compiler 19.1.0.166|
 |ROMP| 20ac93c |  GCC/gfortran 7.4.0 |
+|Coderrect| 0.8.0 | Clang/LLVM 9.0.0|
+
+Note that Coderrect does not require a specific compiler version, as long as the user's code can be built on their machine. However, for the static analysis Coderrect generates LLVM IR using Clang-9.0.0, which is packaged into the tool.
