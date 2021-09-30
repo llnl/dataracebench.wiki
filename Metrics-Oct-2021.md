@@ -4,6 +4,20 @@ Others: Docker container @ OSX with 2.9 GHz Quad-Core Intel Core i7
 
 ## Metrics report:
 
+| Tool | Languages | TP | FP | TN | FN |  Recall | Specificity | Precision | Accuracy| TSR | Adjusted F1 |
+|------|-----------|----|----|----|----|---------|-------------|-----------|---------|-----|-------------|
+|**Intel Inspector**|C/C++|76|41|46|10   |0.837  | 0.5287 | 0.6495 | 0.7052| 0.9558 | 0.7487|
+|**ROMP**|C/C++| 62	| 13 | 65 | 18 | 0.775 | 0.8333 | 0.8266 | 0.8037 | 0.8729  | 0.8000|
+|**ThreadSanitizer**|C/C++|69 |1|89| 20 |0.7752|0.9888|0.9857|0.8826|0.9889|0.8679|
+|**Coderrect**|C/C++|74 | 2  | 87 | 14  | 0.8409  | 0.9775      | 0.9736    | 0.9096  |0.9779| 0.9024     |
+|**LLOV**|C/C++| | | |   |  |  |  | |  | |
+|**Intel Inspector**|Fortran| | | |   |  |  |  | |  | |
+|**ROMP**|Fortran| 57	| 10 | 54 | 20 | 0.7402 | 0.8437 | 0.8507 | 0.7872|0.8392  | 0.7916|
+|**ThreadSanitizer**|Fortran| 52 |0|65	| 15 | 0.7761  | 1 | 1 | 0.8863|0.7857| 0.8739|
+|**Coderrect**|Fortran|52| 0| 66 | 15 | 0.8148  | 0.8533  | 0.8571 | 0.8333  |0.9398| 0.8354 | 
+|**LLOV**|Fortran| | | |   |  |  |  | |  | |
+
+
 
 ## Metrics formula:
 
