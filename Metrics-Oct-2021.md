@@ -29,22 +29,22 @@ Fine-grain checking with source line information:
 |**ThreadSanitizer**|C/C++|||| |||||0.9889||
 |**Coderrect**|C/C++||  | |  |  |      |    |  |0.9779|     |
 |**LLOV**|C/C++||||| | | || 0.9613 ||
-|**Intel Inspector**|Fortran|||| | | | || 0.9464 ||
-|**ROMP**|Fortran|	| | | | | | ||0.8392  ||
-|**ThreadSanitizer**|Fortran| ||| |  | | ||0.7857||
-|**Coderrect**|Fortran||| | |  |  | |  |0.9398| | 
-|**LLOV**|Fortran| |||  | | | || 0.9457 ||
+|**Intel Inspector**|Fortran|64|51|175|30|0.681 |0.774 |0.556 |0.747| 0.946 |0.579|
+|**ROMP**|Fortran|49| 57| 173|45|0.521 |0.752 |0.462 |0.655|0.839  |0.411|
+|**ThreadSanitizer**|Fortran|47 |29|196|47|0.5 | 0.871| 0.618|0.723|0.7857|0.434|
+|**Coderrect**|Fortran|44| 28| 197| 50 |0.468  |0.876 |0.611| 0.711  |0.9398| 0.498| 
+|**LLOV**|Fortran| 26|25|200|68 | 0.277| 0.889| 0.510|0.633| 0.9457 |0.339|
 
 Fine-grain checking with source line information & variable read/write access type:
 
 | Tool | Languages | TP | FP | TN | FN |  Recall | Specificity | Precision | Accuracy| TSR | Adjusted F1 |
 |------|-----------|----|----|----|----|---------|-------------|-----------|---------|-----|-------------|
-|**Intel Inspector**|C/C++||||  | | | || 0.9558 ||
-|**ThreadSanitizer**|C/C++|||| |||||0.9889||
-|**LLOV**|C/C++||||| | | || 0.9613 ||
-|**Intel Inspector**|Fortran|||| | | | || 0.9464 ||
-|**ThreadSanitizer**|Fortran| ||| |  | | ||0.7857||
-|**LLOV**|Fortran| |||  | | | || 0.9457 ||
+|**Intel Inspector**|C/C++|83|192|100|28| 0.748| 0.342|0.302 |0.454| 0.9558 |0.411|
+|**ThreadSanitizer**|C/C++|67|20|229|44|0.604|0.920|0.770|0.787|0.9889|0.669|
+|**LLOV**|C/C++|19|11|237|90| 0.174|0.956|0.633 |0.608| 0.9613 |0.263|
+|**Intel Inspector**|Fortran|66|81|158|34|0.66 |0.661 |0.449 |0.661| 0.9464 |0.506|
+|**ThreadSanitizer**|Fortran| 35|46|187|65 | 0.35 |0.803 |0.432 |0.610|0.7857|0.304|
+|**LLOV**|Fortran|26 |25|208|73|0.263| 0.893| 0.510|0.629| 0.9457 |0.328|
 
 
 
