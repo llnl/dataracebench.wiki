@@ -5,6 +5,8 @@ Others: Docker container @ OSX with 2.9 GHz Quad-Core Intel Core i7
 
 ## Metrics report:
 
+File-level checking:
+
 | Tool | Languages | TP | FP | TN | FN |  Recall | Specificity | Precision | Accuracy| TSR | Adjusted F1 |
 |------|-----------|----|----|----|----|---------|-------------|-----------|---------|-----|-------------|
 |**Intel Inspector**|C/C++|76|41|46|10   |0.837  | 0.5287 | 0.6495 | 0.7052| 0.9558 | 0.7487|
@@ -17,6 +19,32 @@ Others: Docker container @ OSX with 2.9 GHz Quad-Core Intel Core i7
 |**ThreadSanitizer**|Fortran| 52 |0|65	| 15 | 0.7761  | 1 | 1 | 0.8863|0.7857| 0.8739|
 |**Coderrect**|Fortran|52| 0| 66 | 15 | 0.8148  | 0.8533  | 0.8571 | 0.8333  |0.9398| 0.8354 | 
 |**LLOV**|Fortran| 40 | 11| 70| 36  | 0.5263 | 0.8641 | 0.7843 | 0.7006| 0.9457 | 0.6299|
+
+Fine-grain checking with source line information:
+
+| Tool | Languages | TP | FP | TN | FN |  Recall | Specificity | Precision | Accuracy| TSR | Adjusted F1 |
+|------|-----------|----|----|----|----|---------|-------------|-----------|---------|-----|-------------|
+|**Intel Inspector**|C/C++||||  | | | || 0.9558 ||
+|**ROMP**|C/C++| | | | | | | | | 0.8729  ||
+|**ThreadSanitizer**|C/C++|||| |||||0.9889||
+|**Coderrect**|C/C++||  | |  |  |      |    |  |0.9779|     |
+|**LLOV**|C/C++||||| | | || 0.9613 ||
+|**Intel Inspector**|Fortran|||| | | | || 0.9464 ||
+|**ROMP**|Fortran|	| | | | | | ||0.8392  ||
+|**ThreadSanitizer**|Fortran| ||| |  | | ||0.7857||
+|**Coderrect**|Fortran||| | |  |  | |  |0.9398| | 
+|**LLOV**|Fortran| |||  | | | || 0.9457 ||
+
+Fine-grain checking with source line information & variable read/write access type:
+
+| Tool | Languages | TP | FP | TN | FN |  Recall | Specificity | Precision | Accuracy| TSR | Adjusted F1 |
+|------|-----------|----|----|----|----|---------|-------------|-----------|---------|-----|-------------|
+|**Intel Inspector**|C/C++||||  | | | || 0.9558 ||
+|**ThreadSanitizer**|C/C++|||| |||||0.9889||
+|**LLOV**|C/C++||||| | | || 0.9613 ||
+|**Intel Inspector**|Fortran|||| | | | || 0.9464 ||
+|**ThreadSanitizer**|Fortran| ||| |  | | ||0.7857||
+|**LLOV**|Fortran| |||  | | | || 0.9457 ||
 
 
 
