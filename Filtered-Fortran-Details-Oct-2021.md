@@ -1,0 +1,169 @@
+|ID|Name|haverace|Intel Inspector|Intel Inspector|ThreadSanitizer|ThreadSanitizer|ROMP|ROMP|Coderrect|Coderrect|LLOV|LLOV|
+|--|----|--------|-----------|---------|-----------|---------|-----------|---------|-----------|---------|-----------|---------|
+|ID|||race|type|race|type|race|type|race|type|race|type|
+|1|DRB001-antidep1-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|2|DRB002-antidep1-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|3|DRB003-antidep2-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|4|DRB004-antidep2-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|5|DRB005-indirectaccess1-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|  |CSG|
+|6|DRB006-indirectaccess2-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|7|DRB007-indirectaccess3-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|8|DRB008-indirectaccess4-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|9|DRB009-lastprivatemissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|10|DRB010-lastprivatemissing-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|11|DRB011-minusminus-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|12|DRB012-minusminus-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|13|DRB013-nowait-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|14|DRB014-outofbounds-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|15|DRB015-outofbounds-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|16|DRB016-outputdep-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|17|DRB017-outputdep-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|18|DRB018-plusplus-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|19|DRB019-plusplus-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|20|DRB020-privatemissing-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|21|DRB021-reductionmissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|22|DRB022-reductionmissing-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|23|DRB023-sections1-orig-yes.f95|Y|1|TP|0|FN|1|TP|1|TP|1|TP|
+|24|DRB024-simdtruedep-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|25|DRB025-simdtruedep-var-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|26|DRB026-targetparallelfor-orig-yes.f95|Y|1|TP|  |CSG|1|TP|0|FN|0|FN|
+|27|DRB027-taskdependmissing-orig-yes.f95|Y|1|TP|1|TP|0|FN|0|FN|0|FN|
+|28|DRB028-privatemissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|29|DRB029-truedep1-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|30|DRB030-truedep1-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|31|DRB031-truedepfirstdimension-orig-yes.f95|Y|1|TP|1|TP|0|FN|1|TP|1|TP|
+|32|DRB032-truedepfirstdimension-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|33|DRB033-truedeplinear-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|34|DRB034-truedeplinear-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|35|DRB035-truedepscalar-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|36|DRB036-truedepscalar-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|37|DRB037-truedepseconddimension-orig-yes.f95|Y|1|TP|1|TP|0|FN|1|TP|1|TP|
+|38|DRB038-truedepseconddimension-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|39|DRB039-truedepsingleelement-orig-yes.f95|Y|0|FN|1|TP|1|TP|1|TP|1|TP|
+|40|DRB040-truedepsingleelement-var-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|43|DRB043-adi-parallel-no.F95|N|  |CSG|0|TN|0|TN|  |CSG|0||
+|44|DRB044-adi-tile-no.F95|N|  |CSG|0|TN|0|TN|  |CSG|0||
+|45|DRB045-doall1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|46|DRB046-doall2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|47|DRB047-doallchar-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|48|DRB048-firstprivate-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|49|DRB049-write-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|50|DRB050-functionparameter-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|1|FP|
+|51|DRB051-getthreadnum-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|52|DRB052-indirectaccesssharebase-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|53|DRB053-inneronly1-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|54|DRB054-inneronly2-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|57|DRB057-jacobiinitialize-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|58|DRB058-jacobikernel-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|59|DRB059-lastprivate-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|60|DRB060-matrixmultiply-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|61|DRB061-matrixvector1-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|62|DRB062-matrixvector2-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|63|DRB063-outeronly1-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|64|DRB064-outeronly2-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|65|DRB065-pireduction-orig-no.f95|N|0|TN|0|TN|0|TN|  |CSG|  |CSG|
+|66|DRB066-pointernoaliasing-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|67|DRB067-restrictpointer1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|68|DRB068-restrictpointer2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|69|DRB069-sectionslock1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|70|DRB070-simd1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|71|DRB071-targetparallelfor-orig-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|72|DRB072-taskdep1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|73|DRB073-doall2-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|74|DRB074-flush-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|75|DRB075-getthreadnum-orig-yes.f95|Y|1|TP|0|FN|0|FN|1|TP|0|FN|
+|76|DRB076-flush-orig-no.f95|N|0|TN|0|TN|1|FP|0|TN|0|TN|
+|77|DRB077-single-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|78|DRB078-taskdep2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|79|DRB079-taskdep3-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|80|DRB080-func-arg-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|81|DRB081-func-arg-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|82|DRB082-declared-in-func-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|83|DRB083-declared-in-func-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|84|DRB084-threadprivatemissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|85|DRB085-threadprivate-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|86|DRB086-static-data-member-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|87|DRB087-static-data-member2-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|88|DRB088-dynamic-storage-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|89|DRB089-dynamic-storage2-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|90|DRB090-static-local-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|91|DRB091-threadprivate2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|92|DRB092-threadprivatemissing2-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|93|DRB093-doall2-collapse-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|94|DRB094-doall2-ordered-orig-no.f95|N|1|FP|0|TN|0|TN|  |CSG|  |CSG|
+|95|DRB095-doall2-taskloop-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|96|DRB096-doall2-taskloop-collapse-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|97|DRB097-target-teams-distribute-orig-no.f95|N|0|TN|  |CSG|1|FP|0|TN|0|TN|
+|98|DRB098-simd2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|99|DRB099-targetparallelfor2-orig-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|100|DRB100-task-reference-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|101|DRB101-task-value-orig-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|102|DRB102-copyprivate-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|103|DRB103-master-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|104|DRB104-nowait-barrier-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|105|DRB105-taskwait-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|106|DRB106-taskwaitmissing-orig-yes.f95|Y|1|TP|1|TP|0|FN|0|FN|0|FN|
+|107|DRB107-taskgroup-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|108|DRB108-atomic-orig-no.f95|N|0|TN|0|TN|1|FP|0|TN|0|TN|
+|109|DRB109-orderedmissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|110|DRB110-ordered-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|111|DRB111-linearmissing-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|112|DRB112-linear-orig-no.f95|N|0|TN|0|TN|0|TN|1|FP|0|TN|
+|113|DRB113-default-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|114|DRB114-if-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|0|FN|
+|115|DRB115-forsimd-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|116|DRB116-target-teams-orig-yes.f95|Y|1|TP|  |CSG|0|FN|0|FN|0|FN|
+|117|DRB117-taskwait-waitonlychild-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|118|DRB118-nestlock-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|1|FP|
+|119|DRB119-nestlock-orig-yes.f95|Y|1|TP|1|TP|1|TP|1|TP|1|TP|
+|120|DRB120-barrier-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|121|DRB121-reduction-orig-no.f95|N|0|TN|0|TN|1|FP|0|TN|0|TN|
+|122|DRB122-taskundeferred-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|123|DRB123-taskundeferred-orig-yes.f95|Y|1|TP|1|TP|0|FN|0|FN|0|FN|
+|124|DRB124-master-orig-yes.f95|Y|1|TP|1|TP|1|TP|0|FN|0|FN|
+|125|DRB125-single-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|126|DRB126-firstprivatesections-orig-no.f95|N|0|TN|0|TN|1|FP|0|TN|0|TN|
+|127|DRB127-tasking-threadprivate1-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|128|DRB128-tasking-threadprivate2-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|129|DRB129-mergeable-taskwait-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|130|DRB130-mergeable-taskwait-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|131|DRB131-taskdep4-orig-omp45-yes.f95|Y|1|TP|0|FN|0|FN|0|FN|0|FN|
+|132|DRB132-taskdep4-orig-omp45-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|133|DRB133-taskdep5-orig-omp45-no.f95|N|1|FP|0|TN|0|TN|0|TN|0|TN|
+|134|DRB134-taskdep5-orig-omp45-yes.f95|Y|1|TP|0|FN|0|FN|0|FN|0|FN|
+|135|DRB135-taskdep-mutexinoutset-orig-omp50-no.f95|N|  |CSG|  |CSG|  |CSG|0|TN|0|TN|
+|136|DRB136-taskdep-mutexinoutset-orig-yes.f95|Y|1|TP|1|TP|0|FN|0|FN|0|FN|
+|137|DRB137-simdsafelen-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
+|138|DRB138-simdsafelen-orig-yes.f95|Y|0|FN|0|FN|0|FN|0|FN|0|FN|
+|139|DRB139-worksharingcritical-orig-no.f95|N|  |CSG|0|TN|1|FP|0|TN|0|TN|
+|140|DRB140-reduction-barrier-orig-yes.f95|Y|0|FN|1|TP|1|TP|1|TP|0|FN|
+|141|DRB141-reduction-barrier-orig-no.f95|N|0|TN|0|TN|1|FP|0|TN|0|TN|
+|142|DRB142-acquirerelease-orig-omp50-yes.f95|Y|0|FN|  |CSG|  |CSG|  |CSG|  |CSG|
+|143|DRB143-acquirerelease-orig-omp50-no.f95|N|0|TN|  |CSG|  |CSG|  |CSG|  |CSG|
+|144|DRB144-critical-missingreduction-orig-gpu-yes.f95|Y|0|FN|  |CSG|0|FN|1|TP|1|TP|
+|145|DRB145-atomiccritical-orig-gpu-no.f95|N|0|TN|  |CSG|1|FP|0|TN|0|TN|
+|146|DRB146-atomicupdate-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|147|DRB147-critical1-orig-gpu-no.f95|N|0|TN|  |CSG|1|FP|0|TN|0|TN|
+|148|DRB148-critical1-orig-gpu-yes.f95|Y|0|FN|  |CSG|0|FN|1|TP|1|TP|
+|149|DRB149-missingdata1-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|1|FP|0|TN|
+|150|DRB150-missinglock1-orig-gpu-yes.f95|Y|0|FN|  |CSG|0|FN|1|TP|1|TP|
+|151|DRB151-missinglock3-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|1|TP|
+|152|DRB152-missinglock2-orig-gpu-no.f95|N|1|FP|  |CSG|0|TN|0|TN|1|FP|
+|153|DRB153-missinglock2-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|1|TP|
+|154|DRB154-missinglock3-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|155|DRB155-missingordered-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|156|DRB156-missingordered-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|1|TP|
+|157|DRB157-missingorderedsimd-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|1|TP|
+|158|DRB158-missingtaskbarrier-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|0|TN|0|TN|
+|159|DRB159-nobarrier-orig-gpu-no.f95|N|0|TN|  |CSG|0|TN|1|FP|1|FP|
+|160|DRB160-nobarrier-orig-gpu-yes.f95|Y|0|FN|  |CSG|0|FN|1|TP|0|FN|
+|161|DRB161-nolocksimd-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|0|FN|
+|162|DRB162-nolocksimd-orig-gpu-no.f95|N|0|TN|  |CSG|1|FP|0|TN|0|TN|
+|163|DRB163-simdmissinglock1-orig-gpu-no.f95|N|0|TN|  |CSG|1|FP|0|TN|0|TN|
+|164|DRB164-simdmissinglock1-orig-gpu-yes.f95|Y|1|TP|  |CSG|1|TP|1|TP|1|TP|
+|165|DRB165-taskdep4-orig-omp50-yes.f95|Y|  |CSG|  |CSG|  |CSG|  |CSG|  |CSG|
+|166|DRB166-taskdep4-orig-omp50-no.f95|N|  |CSG|  |CSG|  |CSG|  |CSG|  |CSG|
+|167|DRB167-taskdep5-orig-omp50-no.f95|N|  |CSG|  |CSG|  |CSG|  |CSG|  |CSG|
+|168|DRB168-taskdep5-orig-omp50-yes.f95|Y|  |CSG|  |CSG|  |CSG|  |CSG|  |CSG|
+|169|DRB169-workshare-orig-yes.f95|Y|0|FN|0|FN|1|TP|0|FN|0|FN|
+|170|DRB170-workshare-orig-no.f95|N|0|TN|0|TN|0|TN|0|TN|0|TN|
