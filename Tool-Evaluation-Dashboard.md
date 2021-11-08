@@ -12,5 +12,6 @@ We try to publish the latest evaluation results of available data race detection
 |   |  | [[Filtered C/C++ Details Aug 2020]] | [[Filtered Fortran Details Aug 2020]] |
 | 1.3.2  | [[Metrics Oct 2020]]| [[C/CPP Details Oct 2020]] | [[Fortran Details Oct 2020]] |
 |   |  | [[Filtered C/CPP Details Oct 2020]] | [[Filtered Fortran Details Oct 2020]] |
-| 1.4.0  | [[Metrics Oct 2021]]| [[Filtered C/CPP Details Oct 2021]] | [[Filtered Fortran Details Oct 2021]] |
+| 1.4.0  | [[Metrics Oct 2021]]| [[C/CPP Details Oct 2021]] | [[Fortran Details Oct 2021]] |
+|   |  | [[Filtered C/CPP Details Oct 2021]] | [[Filtered Fortran Details Oct 2021]] |
 
