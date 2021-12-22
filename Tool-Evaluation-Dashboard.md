@@ -15,3 +15,12 @@ We try to publish the latest evaluation results of available data race detection
 | 1.4.0  | [[Metrics Oct 2021]]| [[C/CPP Details Oct 2021]] | [[Fortran Details Oct 2021]] |
 |   |  | [[Filtered C/CPP Details Oct 2021]] | [[Filtered Fortran Details Oct 2021]] |
 
+Abbreviations used in Dashboard reports:
+* TP: True positive
+* FN: False negative
+* FP: False positive
+* TN: True negative
+* CSF: Compile-time segmentation faults
+* CUN: Unsupported feature
+* RSF: Runtime segmentation faults
+* RTO: Runtime timeout
